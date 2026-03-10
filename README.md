@@ -1,2 +1,3 @@
 # Demo
-Just a basic repo
+Just a basic repo about git functions
+
